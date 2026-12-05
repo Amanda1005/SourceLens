@@ -4,7 +4,7 @@
     "full_name": "wangzan101/Mika",
     "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
     "url": "https://github.com/wangzan101/Mika",
-    "stars": 10758,
+    "stars": 10783,
     "language": "Kotlin",
     "topics": [
       "accessibility",
@@ -27,7 +27,7 @@
     "full_name": "openfilm/openfilm",
     "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
     "url": "https://github.com/openfilm/openfilm",
-    "stars": 10290,
+    "stars": 10340,
     "language": "TypeScript",
     "topics": [
       "ai-video",
@@ -42,15 +42,15 @@
     "created_at": "2026-10-04T09:29:07Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "An AI video agent for transforming coding agents into video creators.",
-    "desc_zh": "视频人工智能"
+    "desc_en": "An AI that turns coding agents into video creators, with editing features included.",
+    "desc_zh": "人工智能视频创作者"
   },
   {
     "name": "SoduWork",
     "full_name": "mdiri-ai/SoduWork",
     "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "url": "https://github.com/mdiri-ai/SoduWork",
-    "stars": 9936,
+    "stars": 9990,
     "language": "JavaScript",
     "topics": [
       "agent-harness",
@@ -77,29 +77,29 @@
     "created_at": "2026-10-29T02:43:14Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "An AI-native engine for teams and agent workflows.",
-    "desc_zh": "人工智能协作引擎"
+    "desc_en": "A platform for creating, managing, and hosting AI agents.",
+    "desc_zh": "智能代理平台"
   },
   {
     "name": "ZCode",
     "full_name": "zai-org/ZCode",
     "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
     "url": "https://github.com/zai-org/ZCode",
-    "stars": 9056,
+    "stars": 9063,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-09-20T12:01:16Z",
     "category_hint": "AI Tools",
-    "category": "AI Tools",
-    "desc_en": "Z Code is Z.ai's coding tool powered by AI for intelligent extension.",
-    "desc_zh": "智能编程工具"
+    "category": "Dev Tools",
+    "desc_en": "ZCode is a TypeScript coding agent with AI capabilities.",
+    "desc_zh": "知力编译器ZCode"
   },
   {
     "name": "ui",
     "full_name": "vercel-labs/ui",
     "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
     "url": "https://github.com/vercel-labs/ui",
-    "stars": 8540,
+    "stars": 8607,
     "language": "TypeScript",
     "topics": [
       "accessibility",
@@ -123,15 +123,15 @@
     "created_at": "2026-10-26T17:39:27Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "A TypeScript library for AI-driven component behaviors in user interfaces.",
-    "desc_zh": "人工智能驱动的组件行为库"
+    "desc_en": "TypeScript library for building AI-driven, accessible user interfaces.",
+    "desc_zh": "人工智能设计图形用户界面"
   },
   {
     "name": "xerj",
     "full_name": "xerj-org/xerj",
     "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
     "url": "https://github.com/xerj-org/xerj",
-    "stars": 23679,
+    "stars": 22794,
     "language": "Rust",
     "topics": [
       "agent-memory",
@@ -157,16 +157,16 @@
     ],
     "created_at": "2026-06-30T04:32:45Z",
     "category_hint": "Dev Tools",
-    "category": "AI Tools",
-    "desc_en": "Xerj is a Rust-based AI search engine providing full-text, vector, and hybrid searches.",
-    "desc_zh": "一个基于Rust的AI搜索引擎"
+    "category": "Dev Tools",
+    "desc_en": "Rust-based bot and agent search engine with code and document indexing.",
+    "desc_zh": "機器學習搜索引擎"
   },
   {
     "name": "opencodex",
     "full_name": "lidge-jun/opencodex",
     "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
     "url": "https://github.com/lidge-jun/opencodex",
-    "stars": 18879,
+    "stars": 18882,
     "language": "TypeScript",
     "topics": [
       "ai-gateway",
@@ -193,29 +193,29 @@
     "created_at": "2026-06-18T23:03:18Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "A universal proxy for various language models using Codex CLI and SDK.",
-    "desc_zh": "灵活性强的多语言模型代理"
+    "desc_en": "Opencodex is a universal proxy for various LLMs with Codex CLI.",
+    "desc_zh": "開源伺服器，通用LLM"
   },
   {
     "name": "openwiki",
     "full_name": "langchain-ai/openwiki",
     "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
     "url": "https://github.com/langchain-ai/openwiki",
-    "stars": 18255,
+    "stars": 18259,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-06-22T23:48:26Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
-    "desc_zh": "OpenWiki is a CLI that writes "
+    "desc_en": "A CLI tool to manage documentation for your codebase.",
+    "desc_zh": "用於編輯代碼碼頭文檔"
   },
   {
     "name": "codex-security",
     "full_name": "openai/codex-security",
     "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
     "url": "https://github.com/openai/codex-security",
-    "stars": 14567,
+    "stars": 14573,
     "language": "TypeScript",
     "topics": [
       "ai-security",
@@ -237,35 +237,50 @@
     "created_at": "2026-07-13T22:00:13Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "OpenAI's Codex Security provides CLI and SDK for security vulnerability management in code.",
-    "desc_zh": "开源型安全工具 微信"
+    "desc_en": "Codex Security CLI and SDK assist in identifying and fixing security issues in applications.",
+    "desc_zh": "安全性审查コードX工具"
   },
   {
-    "name": "MiMo-Code",
-    "full_name": "XiaomiMiMo/MiMo-Code",
-    "description": "MiMo Code: Where Models and Agents Co-Evolve",
-    "url": "https://github.com/XiaomiMiMo/MiMo-Code",
-    "stars": 13807,
-    "language": "TypeScript",
+    "name": "rust-anything",
+    "full_name": "erkamyaman/rust-anything",
+    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "stars": 14103,
+    "language": "Rust",
     "topics": [
-      "ai",
-      "ai-agents",
+      "agent-skills",
+      "claude-code",
       "cli",
-      "mimo",
-      "mimo-code"
+      "code-migration",
+      "codex",
+      "ffi",
+      "golang",
+      "java",
+      "javascript",
+      "mcp",
+      "migration",
+      "napi",
+      "performance",
+      "porting",
+      "pyo3",
+      "python",
+      "rewrite",
+      "ruby",
+      "rust",
+      "typescript"
     ],
-    "created_at": "2026-06-10T11:52:41Z",
+    "created_at": "2026-11-16T12:10:36Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "A framework for developing evolutionary models and agents using TypeScript.",
-    "desc_zh": "用于编程多模型和代理的框架"
+    "desc_en": "Convert tech projects incrementally into Rust from various languages.",
+    "desc_zh": "将多语言项目逐步转换成Rust"
   },
   {
     "name": "RemoveMacAI",
     "full_name": "omlahore/RemoveMacAI",
     "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
     "url": "https://github.com/omlahore/RemoveMacAI",
-    "stars": 6469,
+    "stars": 6482,
     "language": "Swift",
     "topics": [
       "ai-blocker",
@@ -283,15 +298,15 @@
     "created_at": "2026-09-29T11:02:39Z",
     "category_hint": "Data & Analytics",
     "category": "Dev Tools",
-    "desc_en": "A tool to disable Apple Intelligence features on Mac.",
-    "desc_zh": "停止苹果AI功能"
+    "desc_en": "Native app and CLI to disable Apple Intelligence on Mac.",
+    "desc_zh": "開啟停止 Ai 模型"
   },
   {
     "name": "cosmo-edge",
     "full_name": "cosmo-wander-ai/cosmo-edge",
     "description": "Production-grade C++ edge AI engine for video analytics and on-device VLM across Sophon, Rockchip RKNN, and x86, with visual orchestration, real-time OSD, events, and reproducible benchmarks.",
     "url": "https://github.com/cosmo-wander-ai/cosmo-edge",
-    "stars": 2138,
+    "stars": 2139,
     "language": "C",
     "topics": [
       "bm1688",
@@ -313,8 +328,8 @@
     "created_at": "2026-06-09T03:54:53Z",
     "category_hint": "Data & Analytics",
     "category": "Data & Analytics",
-    "desc_en": "C++ edge AI engine for video analytics and on-device VLM, supporting multiple platforms.",
-    "desc_zh": "视频分析 Edge-E地AI引擎"
+    "desc_en": "A C++ edge AI engine for video analytics, OSD, and benchmarks across multiple platforms.",
+    "desc_zh": "多平台视频分析 Edge AI"
   },
   {
     "name": "talivia",
@@ -341,15 +356,15 @@
     "created_at": "2026-07-29T07:56:49Z",
     "category_hint": "Data & Analytics",
     "category": "Data & Analytics",
-    "desc_en": "A TypeScript-powered analytics platform for monitoring and attributing revenue.",
-    "desc_zh": "数据分析平台"
+    "desc_en": "Open-source revenue-first analytics platform for founders, including web analytics and session replay.",
+    "desc_zh": "开源增长火力mathbf数据分析"
   },
   {
     "name": "dashboard-design-skill",
     "full_name": "abdiraimov-otabek/dashboard-design-skill",
     "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards.",
     "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
-    "stars": 1290,
+    "stars": 1296,
     "language": "Shell",
     "topics": [
       "agent-skills",
@@ -365,8 +380,8 @@
     "created_at": "2026-10-20T06:20:46Z",
     "category_hint": "Data & Analytics",
     "category": "Data & Analytics",
-    "desc_en": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, s",
-    "desc_zh": "A Claude Code skill for clean,"
+    "desc_en": "Skill for creating insightful dashboard UIs from a collection of best practices.",
+    "desc_zh": "データ可视化创意"
   },
   {
     "name": "high-stakes-analytics-decision-lab",
@@ -388,15 +403,15 @@
     "created_at": "2026-07-29T03:06:23Z",
     "category_hint": "Data & Analytics",
     "category": "Data & Analytics",
-    "desc_en": "A Python library for conducting repeatable analytics using public data for informed decision-making.",
-    "desc_zh": "数据分析技能库"
+    "desc_en": "GitHub repository featuring reusable Python analytics skills and public data.",
+    "desc_zh": "数据分析功能的GitHub存储"
   },
   {
     "name": "Anthropic-Cybersecurity-Skills",
     "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
     "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
     "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-    "stars": 37137,
+    "stars": 37165,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -423,15 +438,15 @@
     "created_at": "2026-02-25T09:47:50Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "Repository provides structured cybersecurity skills for AI agents aligned with key security frameworks.",
-    "desc_zh": "安全性技能集"
+    "desc_en": "Repository maps AI agents to cybersecurity skills using multiple security frameworks.",
+    "desc_zh": "安全框架"
   },
   {
     "name": "AiSOC",
     "full_name": "beenuar/AiSOC",
     "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
     "url": "https://github.com/beenuar/AiSOC",
-    "stars": 9248,
+    "stars": 9346,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -458,15 +473,15 @@
     "created_at": "2026-05-02T03:30:19Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "An open-source AI-based Security Operations Center for threat detection and response.",
-    "desc_zh": "AI 置信息安全中心"
+    "desc_en": "Open-source platform for AI-driven security operations and incident response.",
+    "desc_zh": "密集型AI幕口"
   },
   {
     "name": "artex-global",
     "full_name": "jiwoochris/artex-global",
     "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
     "url": "https://github.com/jiwoochris/artex-global",
-    "stars": 5915,
+    "stars": 5966,
     "language": "Go",
     "topics": [
       "ai-agent",
@@ -487,15 +502,15 @@
     "created_at": "2026-10-03T14:49:48Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "An LLM-based, multi-agent penetration-testing framework with i18n support.",
-    "desc_zh": "安全漏洞检测自动框架"
+    "desc_en": "ARM's ARTEX framework for automated penetration testing, supporting multiple languages.",
+    "desc_zh": "API 技術"
   },
   {
     "name": "SilentSniffer",
     "full_name": "AhmadHassan-BTed/SilentSniffer",
     "description": "A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular architecture for browser-based intelligence gathering, hardware fingerprinting, and security research.",
     "url": "https://github.com/AhmadHassan-BTed/SilentSniffer",
-    "stars": 5839,
+    "stars": 5838,
     "language": "JavaScript",
     "topics": [
       "browser-security",
@@ -517,15 +532,15 @@
     "created_at": "2026-04-26T12:54:53Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "A framework for de-anonymizing and identifying vulnerabilities in browser environments.",
-    "desc_zh": "安全診斷框架"
+    "desc_en": "A de-anonymization and vulnerability framework for browser-based intelligence and security.",
+    "desc_zh": "密码破解框架"
   },
   {
     "name": "Clouds-Against-Humanity",
     "full_name": "ChiefGyk3D/Clouds-Against-Humanity",
     "description": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.",
     "url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
-    "stars": 4743,
+    "stars": 4802,
     "language": "Python",
     "topics": [
       "aws",
@@ -548,15 +563,15 @@
     "created_at": "2026-10-10T17:50:27Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "An open-source homelab to learn cloud security through building projects.",
-    "desc_zh": "每日云安全课堂"
+    "desc_en": "Learn cloud security by building it out in an open-source homelab.",
+    "desc_zh": "云安全学造自然而致"
   },
   {
     "name": "loop-engineering",
     "full_name": "cobusgreyling/loop-engineering",
     "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.",
     "url": "https://github.com/cobusgreyling/loop-engineering",
-    "stars": 11872,
+    "stars": 11873,
     "language": "TypeScript",
     "topics": [
       "agentic-ai",
@@ -580,15 +595,15 @@
     "created_at": "2026-06-09T06:28:20Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "A TypeScript repository for designing AI-driven coding agents and automation tools.",
-    "desc_zh": "设计AI代理器和自动化工具"
+    "desc_en": "A TypeScript library offering AI-driven tools for code generation and system design.",
+    "desc_zh": "设计框架，编程助手"
   },
   {
     "name": "lint",
     "full_name": "shadcn-ui/lint",
     "description": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
     "url": "https://github.com/shadcn-ui/lint",
-    "stars": 3820,
+    "stars": 3823,
     "language": "TypeScript",
     "topics": [
       "agents",
@@ -603,29 +618,29 @@
     "created_at": "2026-09-02T11:51:38Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "TypeScript agent-first linter for Tailwind-inspired design systems.",
-    "desc_zh": "设计lint工具"
+    "desc_en": "An agent-first linter for Tailwind design systems with TypeScript.",
+    "desc_zh": "故事系统\tLint器"
   },
   {
     "name": "CS-Fundamentals",
     "full_name": "Krishnagangwal/CS-Fundamentals",
     "description": "Curated CS fundamentals for placement prep: DSA,Computer Networks, DBMS & SQL, OOPs, Operating Systems, System Design & Software Engineering",
     "url": "https://github.com/Krishnagangwal/CS-Fundamentals",
-    "stars": 3531,
+    "stars": 3532,
     "language": "",
     "topics": [],
     "created_at": "2026-06-28T07:08:15Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "A collection of curated fundamental Computer Science topics for placement preparation.",
-    "desc_zh": "设计原理"
+    "desc_en": "Curriculum for software engineering and computer science interviewing preparation.",
+    "desc_zh": "设计倡议"
   },
   {
     "name": "video-talkcraft",
     "full_name": "Vincentwei1021/video-talkcraft",
     "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
     "url": "https://github.com/Vincentwei1021/video-talkcraft",
-    "stars": 2678,
+    "stars": 2685,
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -644,15 +659,15 @@
     "created_at": "2026-08-22T17:11:05Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "An AI-driven platform for creating explainer videos with motion design.",
-    "desc_zh": "动作设计简介视频平台"
+    "desc_en": "Video-talkcraft: turn Claude Code into a motion-design studio for voiceover-explainer videos.",
+    "desc_zh": "视频讲堂: 实现库洛德编程."
   },
   {
     "name": "breakscale",
     "full_name": "workersio/breakscale",
     "description": "Build a system, load it until it breaks, and watch why. A system design simulator for learning distributed systems.",
     "url": "https://github.com/workersio/breakscale",
-    "stars": 2617,
+    "stars": 2618,
     "language": "TypeScript",
     "topics": [
       "canvas",
@@ -669,8 +684,8 @@
     "created_at": "2026-08-23T06:21:21Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "A simulator for designing and testing distributed system limits.",
-    "desc_zh": "设计系统限境模拟器"
+    "desc_en": "A TypeScript simulator to design and test distributed systems.",
+    "desc_zh": "分布式系统设计模拟器"
   },
   {
     "name": "sphere-sdk",
@@ -688,8 +703,8 @@
     "created_at": "2026-01-27T12:05:07Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "Autonomous agents powered by TypeScript.",
-    "desc_zh": "链上经济代理 SDK"
+    "desc_en": "The SDK allows autonomous agents to securely interact with blockchain in peer-to-peer commerce.",
+    "desc_zh": "用太陽台畸变实现加密交易"
   },
   {
     "name": "crypto-bar-mac",
@@ -723,15 +738,15 @@
     "created_at": "2026-06-22T20:30:03Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "macOS app showing real-time crypto prices with the CoinGecko API",
-    "desc_zh": "币种实时价格显示"
+    "desc_en": "macOS app displaying real-time crypto prices using CoinGecko API, supports Bitcoin and Ethereum.",
+    "desc_zh": "加密价格监控"
   },
   {
     "name": "ebti",
     "full_name": "Wangdev0/ebti",
     "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
     "url": "https://github.com/Wangdev0/ebti",
-    "stars": 1159,
+    "stars": 1161,
     "language": "TypeScript",
     "topics": [
       "blockchain",
@@ -748,8 +763,8 @@
     "created_at": "2026-11-30T16:12:36Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "Open-source engine integrating Solana, Robinhood Chain for unified market event records.",
-    "desc_zh": "区块链自治平台"
+    "desc_en": "Solana, Robinhood Chain, and file imports into a unified record of market events with computable proof.",
+    "desc_zh": "区块链市场数据引擎"
   },
   {
     "name": "AgentLens",
@@ -783,8 +798,8 @@
     "created_at": "2026-04-15T16:21:03Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "A platform for trading AI agents as digital assets in Web3 blockchain environments.",
-    "desc_zh": "区块链算法交易"
+    "desc_en": "A platform for trading digital agents as assets using Blockchain technology.",
+    "desc_zh": "区块链交易平台"
   },
   {
     "name": "swapper-toolkit",
@@ -818,8 +833,28 @@
     "created_at": "2026-03-23T10:53:26Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "DeFi toolkit for AI agents with fund management, trading, and crypto wallet capabilities.",
-    "desc_zh": "区块链 Mittelwares"
+    "desc_en": "Swap funds, execute trades, and manage wallets for AI agents.",
+    "desc_zh": "加密货币智能应用"
+  },
+  {
+    "name": "MiMo-Code",
+    "full_name": "XiaomiMiMo/MiMo-Code",
+    "description": "MiMo Code: Where Models and Agents Co-Evolve",
+    "url": "https://github.com/XiaomiMiMo/MiMo-Code",
+    "stars": 13807,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "cli",
+      "mimo",
+      "mimo-code"
+    ],
+    "created_at": "2026-06-10T11:52:41Z",
+    "category_hint": "Dev Tools",
+    "category": "Dev Tools",
+    "desc_en": "A framework for developing evolutionary models and agents using TypeScript.",
+    "desc_zh": "用于编程多模型和代理的框架"
   },
   {
     "name": "logo-design-skill",
@@ -2168,45 +2203,6 @@
     "category": "Dev Tools",
     "desc_en": "r3f-webgpu-perf is a lightweight performance monitoring tool for React Three Fiber applications runn",
     "desc_zh": "r3f-webgpu-perf is a lightweig"
-  },
-  {
-    "name": "dev_clip",
-    "full_name": "hieudeptrai196/dev_clip",
-    "description": "Copy anything, press Alt + V, and paste it back — with developer super‑powers like JSON/SQL formatting, case transforms, pinning and fullscreen preview.",
-    "url": "https://github.com/hieudeptrai196/dev_clip",
-    "stars": 8,
-    "language": "Go",
-    "topics": [
-      "code",
-      "css",
-      "fun",
-      "golang",
-      "html",
-      "javascript",
-      "tool",
-      "tools",
-      "typesctipt",
-      "wails"
-    ],
-    "created_at": "2026-06-08T03:09:52Z",
-    "category_hint": "Dev Tools",
-    "category": "Dev Tools",
-    "desc_en": "Copy anything, press Alt + V, and paste it back — with developer super‑powers like JSON/SQL formatti",
-    "desc_zh": "Copy anything, press Alt + V, "
-  },
-  {
-    "name": "gitpulse",
-    "full_name": "momenbasel/gitpulse",
-    "description": "Animated GitHub PR triage dashboard - replaces messy notifications with a prioritized action center. Pull your own data locally via gh CLI.",
-    "url": "https://github.com/momenbasel/gitpulse",
-    "stars": 5,
-    "language": "TypeScript",
-    "topics": [],
-    "created_at": "2026-06-08T01:22:35Z",
-    "category_hint": "Data & Analytics",
-    "category": "Data & Analytics",
-    "desc_en": "Animated GitHub PR triage dashboard - replaces messy notifications with a prioritized action center.",
-    "desc_zh": "Animated GitHub PR triage dash"
   },
   {
     "name": "orion-sentinel",
