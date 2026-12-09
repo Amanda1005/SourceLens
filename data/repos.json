@@ -2,9 +2,9 @@
   {
     "name": "sculta",
     "full_name": "wrong-nebula/sculta",
-    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13283,
+    "stars": 14491,
     "language": "Rust",
     "topics": [
       "3d",
@@ -19,15 +19,15 @@
     "created_at": "2026-12-02T18:09:07Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ",
-    "desc_zh": "A 1.2 MB pure-Rust rewrite of "
+    "desc_en": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender:",
+    "desc_zh": "A 1.2 MB pure-Rust 3D modeling"
   },
   {
     "name": "Mika",
     "full_name": "wangzan101/Mika",
     "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
     "url": "https://github.com/wangzan101/Mika",
-    "stars": 11000,
+    "stars": 11077,
     "language": "Kotlin",
     "topics": [
       "accessibility",
@@ -42,15 +42,15 @@
     "created_at": "2026-10-29T14:34:07Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "An on-device AI agent for Android that assists with applications and web automation.",
-    "desc_zh": "安卓智能代理助手"
+    "desc_en": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+    "desc_zh": "An on-device AI agent for Andr"
   },
   {
     "name": "openfilm",
     "full_name": "openfilm/openfilm",
     "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
     "url": "https://github.com/openfilm/openfilm",
-    "stars": 10530,
+    "stars": 10592,
     "language": "TypeScript",
     "topics": [
       "ai-video",
@@ -73,7 +73,7 @@
     "full_name": "mdiri-ai/SoduWork",
     "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "url": "https://github.com/mdiri-ai/SoduWork",
-    "stars": 10305,
+    "stars": 10331,
     "language": "JavaScript",
     "topics": [
       "agent-harness",
@@ -108,21 +108,21 @@
     "full_name": "zai-org/ZCode",
     "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
     "url": "https://github.com/zai-org/ZCode",
-    "stars": 9108,
+    "stars": 9123,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-09-20T12:01:16Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
-    "desc_zh": "Z.ai's coding agent harness. P"
+    "desc_en": "Z.ai's coding agent for efficient software development.",
+    "desc_zh": "强大智能编程助手"
   },
   {
     "name": "xerj",
     "full_name": "xerj-org/xerj",
     "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
     "url": "https://github.com/xerj-org/xerj",
-    "stars": 25734,
+    "stars": 26606,
     "language": "Rust",
     "topics": [
       "agent-memory",
@@ -157,7 +157,7 @@
     "full_name": "lidge-jun/opencodex",
     "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
     "url": "https://github.com/lidge-jun/opencodex",
-    "stars": 18918,
+    "stars": 18935,
     "language": "TypeScript",
     "topics": [
       "ai-gateway",
@@ -192,21 +192,21 @@
     "full_name": "langchain-ai/openwiki",
     "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
     "url": "https://github.com/langchain-ai/openwiki",
-    "stars": 18289,
+    "stars": 18305,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-06-22T23:48:26Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "CLI that manages agent documentation for codebases.",
-    "desc_zh": "資料庫管理 Julia 程式"
+    "desc_en": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
+    "desc_zh": "OpenWiki is a CLI that writes "
   },
   {
     "name": "rust-anything",
     "full_name": "erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "url": "https://github.com/erkamyaman/rust-anything",
-    "stars": 15068,
+    "stars": 15448,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -241,7 +241,7 @@
     "full_name": "openai/codex-security",
     "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
     "url": "https://github.com/openai/codex-security",
-    "stars": 14616,
+    "stars": 14635,
     "language": "TypeScript",
     "topics": [
       "ai-security",
@@ -261,17 +261,14 @@
       "vulnerability-scanning"
     ],
     "created_at": "2026-07-13T22:00:13Z",
-    "category_hint": "Dev Tools",
-    "category": "Dev Tools",
-    "desc_en": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerab",
-    "desc_zh": "OpenAI's Codex Security CLI an"
+    "category_hint": "Dev Tools"
   },
   {
     "name": "RemoveMacAI",
     "full_name": "omlahore/RemoveMacAI",
     "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
     "url": "https://github.com/omlahore/RemoveMacAI",
-    "stars": 6518,
+    "stars": 6532,
     "language": "Swift",
     "topics": [
       "ai-blocker",
@@ -319,7 +316,7 @@
     "full_name": "abdiraimov-otabek/dashboard-design-skill",
     "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards.",
     "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
-    "stars": 1396,
+    "stars": 1414,
     "language": "Shell",
     "topics": [
       "agent-skills",
@@ -340,7 +337,7 @@
     "full_name": "yuhuan-dev/antigravity-usage-monitor",
     "description": "Real-time Google Antigravity monitor for token usage, context windows, quotas, generation speed (TPS), TTFT and subagent analytics.",
     "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
-    "stars": 1106,
+    "stars": 1158,
     "language": "JavaScript",
     "topics": [
       "antigravity",
@@ -389,7 +386,7 @@
     "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
     "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
     "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-    "stars": 37283,
+    "stars": 37312,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -421,7 +418,7 @@
     "full_name": "beenuar/AiSOC",
     "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
     "url": "https://github.com/beenuar/AiSOC",
-    "stars": 9746,
+    "stars": 9844,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -453,7 +450,7 @@
     "full_name": "jiwoochris/artex-global",
     "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
     "url": "https://github.com/jiwoochris/artex-global",
-    "stars": 6118,
+    "stars": 6168,
     "language": "Go",
     "topics": [
       "ai-agent",
@@ -479,7 +476,7 @@
     "full_name": "AhmadHassan-BTed/SilentSniffer",
     "description": "A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular architecture for browser-based intelligence gathering, hardware fingerprinting, and security research.",
     "url": "https://github.com/AhmadHassan-BTed/SilentSniffer",
-    "stars": 5828,
+    "stars": 5825,
     "language": "JavaScript",
     "topics": [
       "browser-security",
@@ -506,7 +503,7 @@
     "full_name": "ChiefGyk3D/Clouds-Against-Humanity",
     "description": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.",
     "url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
-    "stars": 5027,
+    "stars": 5091,
     "language": "Python",
     "topics": [
       "aws",
@@ -534,7 +531,7 @@
     "full_name": "shadcn-ui/lint",
     "description": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
     "url": "https://github.com/shadcn-ui/lint",
-    "stars": 3834,
+    "stars": 3838,
     "language": "TypeScript",
     "topics": [
       "agents",
@@ -554,7 +551,7 @@
     "full_name": "Krishnagangwal/CS-Fundamentals",
     "description": "Curated CS fundamentals for placement prep: DSA,Computer Networks, DBMS & SQL, OOPs, Operating Systems, System Design & Software Engineering",
     "url": "https://github.com/Krishnagangwal/CS-Fundamentals",
-    "stars": 3537,
+    "stars": 3541,
     "language": "",
     "topics": [],
     "created_at": "2026-06-28T07:08:15Z",
@@ -565,7 +562,7 @@
     "full_name": "Vincentwei1021/video-talkcraft",
     "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
     "url": "https://github.com/Vincentwei1021/video-talkcraft",
-    "stars": 2725,
+    "stars": 2746,
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -611,7 +608,7 @@
     "full_name": "deeplethe/solid-glass",
     "description": "A design system for AI applications. Material, physical, tactile, technical.",
     "url": "https://github.com/deeplethe/solid-glass",
-    "stars": 2263,
+    "stars": 2271,
     "language": "TypeScript",
     "topics": [
       "agent-ui",
@@ -682,7 +679,7 @@
     "full_name": "Wangdev0/ebti",
     "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
     "url": "https://github.com/Wangdev0/ebti",
-    "stars": 1152,
+    "stars": 1153,
     "language": "TypeScript",
     "topics": [
       "blockchain",
@@ -1211,41 +1208,6 @@
     "category": "Web3 / Blockchain",
     "desc_en": "Fully decentralized XRP & EVM wallet built by the community for user security.",
     "desc_zh": "加密货币钱包"
-  },
-  {
-    "name": "TheBigBrother",
-    "full_name": "chadi0x/TheBigBrother",
-    "description": "The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual intelligence, Sky Radar tracking, crypto wallet analysis, SSL intelligence, digital footprint reconstruction, EXIF extraction, advanced dorking, and network reconnaissance.",
-    "url": "https://github.com/chadi0x/TheBigBrother",
-    "stars": 773,
-    "language": "Python",
-    "topics": [
-      "ai",
-      "crawler",
-      "crypto",
-      "cybersecurity",
-      "deepfake-detection",
-      "dork",
-      "dorking",
-      "dorks",
-      "exiftool",
-      "forensics",
-      "hunter",
-      "information-gathering",
-      "osint",
-      "osint-tool",
-      "pentesting",
-      "python3",
-      "radar",
-      "redteam",
-      "ssl",
-      "threat-intelligence"
-    ],
-    "created_at": "2025-12-08T13:34:35Z",
-    "category_hint": "Web3 / Blockchain",
-    "category": "Security",
-    "desc_en": "A weaponized OSINT tool for cybersecurity involving username enumeration and tracing digital footprints.",
-    "desc_zh": "一个用于网络安全的高级OSINT工具"
   },
   {
     "name": "gmgn-skills",
