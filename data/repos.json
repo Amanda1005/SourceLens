@@ -1,45 +1,10 @@
 [
   {
-    "name": "dsh-our-free-model",
-    "full_name": "Ebony-Vinyl/dsh-our-free-model",
-    "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-    "stars": 100641,
-    "language": "JavaScript",
-    "topics": [
-      "ai-agents",
-      "ai-gateway",
-      "deepseek",
-      "deepseek-harness",
-      "desktop-app",
-      "dsh",
-      "dsh-plugin",
-      "extension-marketplace",
-      "llm",
-      "llm-gateway",
-      "local-ai",
-      "local-studio",
-      "macos",
-      "model-provider",
-      "model-router",
-      "openai-compatible",
-      "self-hosted",
-      "self-update",
-      "trae",
-      "windows-desktop"
-    ],
-    "created_at": "2026-09-24T16:17:19Z",
-    "category_hint": "AI Tools",
-    "category": "AI Tools",
-    "desc_en": "Kimi K3.1pro; DeepSeek V4.1 models available; AI local gateway; Agent client for free",
-    "desc_zh": "機器學習模型免費"
-  },
-  {
     "name": "sculta",
     "full_name": "wrong-nebula/sculta",
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 35415,
+    "stars": 36244,
     "language": "Rust",
     "topics": [
       "3d",
@@ -54,15 +19,15 @@
     "created_at": "2026-12-02T18:09:07Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "A 3D modeling engine for AI agents using Rust language.",
-    "desc_zh": "人工智能命令式3D建模"
+    "desc_en": "A Rust 3D engine with AI capabilities, suitable for modeling and agents.",
+    "desc_zh": "人工智能3D建模引擎"
   },
   {
     "name": "Mika",
     "full_name": "wangzan101/Mika",
     "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
     "url": "https://github.com/wangzan101/Mika",
-    "stars": 11966,
+    "stars": 12033,
     "language": "Kotlin",
     "topics": [
       "accessibility",
@@ -77,15 +42,15 @@
     "created_at": "2026-10-29T14:34:07Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "Mika: An Android AI agent for device and web app automation.",
-    "desc_zh": "艾尔米卡：安卓的人工智能助手"
+    "desc_en": "An on-device AI agent for Android automating tasks in apps and the web.",
+    "desc_zh": "人工智能系统android"
   },
   {
     "name": "openfilm",
     "full_name": "openfilm/openfilm",
     "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
     "url": "https://github.com/openfilm/openfilm",
-    "stars": 11056,
+    "stars": 11110,
     "language": "JavaScript",
     "topics": [
       "ai-video",
@@ -100,15 +65,15 @@
     "created_at": "2026-10-04T09:29:07Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "Open-source AI-powered video agent for coding agents.",
-    "desc_zh": "AI 视频视频代理"
+    "desc_en": "Converts coding agents into video agents, editable with AI.",
+    "desc_zh": "允許機器學習轉換編碼助手成視頻助手"
   },
   {
     "name": "SoduWork",
     "full_name": "mdiri-ai/SoduWork",
     "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "url": "https://github.com/mdiri-ai/SoduWork",
-    "stars": 10433,
+    "stars": 10434,
     "language": "JavaScript",
     "topics": [
       "agent-harness",
@@ -135,15 +100,38 @@
     "created_at": "2026-10-29T02:43:14Z",
     "category_hint": "AI Tools",
     "category": "AI Tools",
-    "desc_en": "A JavaScript engine for AI agents and workflows, enabling multi-agent orchestration.",
-    "desc_zh": "多代理AI引擎"
+    "desc_en": "The SoduWork repository is an AI-native, self-hosted platform for managing agents and workflows.",
+    "desc_zh": "人工智能作业平台"
+  },
+  {
+    "name": "logo-design-skill",
+    "full_name": "kaankiziltug/logo-design-skill",
+    "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+    "url": "https://github.com/kaankiziltug/logo-design-skill",
+    "stars": 9857,
+    "language": "HTML",
+    "topics": [
+      "agent-skills",
+      "branding",
+      "claude",
+      "claude-skills",
+      "codex",
+      "gemini-cli",
+      "logo-design",
+      "svg"
+    ],
+    "created_at": "2026-09-26T08:23:34Z",
+    "category_hint": "AI Tools",
+    "category": "Design & Creative",
+    "desc_en": "A comprehensive logo-design skill for AI agents including principles and SVG templates.",
+    "desc_zh": "设计中文件技巧集"
   },
   {
     "name": "xerj",
     "full_name": "xerj-org/xerj",
     "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
     "url": "https://github.com/xerj-org/xerj",
-    "stars": 28024,
+    "stars": 28032,
     "language": "Rust",
     "topics": [
       "agent-memory",
@@ -169,16 +157,16 @@
     ],
     "created_at": "2026-06-30T04:32:45Z",
     "category_hint": "Dev Tools",
-    "category": "Dev Tools",
-    "desc_en": "Rust-based AI search engine for indexing code, docs, and PDFs.",
-    "desc_zh": "AI 搜尋引擴vised Rust"
+    "category": "AI Tools",
+    "desc_en": "AI search engine using BM25 and vector search, supports code and agent memory indexing.",
+    "desc_zh": "AI 搜索引擎，支持 BM25 和向量搜索，支持代码和代理记忆索引"
   },
   {
     "name": "rust-anything",
     "full_name": "erkamyaman/rust-anything",
     "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "url": "https://github.com/erkamyaman/rust-anything",
-    "stars": 17929,
+    "stars": 18080,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -205,15 +193,15 @@
     "created_at": "2026-11-16T12:10:36Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "Platform for incremental Rust application rewrites from various languages.",
-    "desc_zh": "逐步骤异步重写 Rust 应用"
+    "desc_en": "Support gradual Rust rewrites for many languages and frameworks.",
+    "desc_zh": "多语言逐步重写支持"
   },
   {
     "name": "genoffice",
     "full_name": "genspark-ai/genoffice",
     "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
     "url": "https://github.com/genspark-ai/genoffice",
-    "stars": 15630,
+    "stars": 15721,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -239,16 +227,16 @@
     ],
     "created_at": "2026-07-31T09:40:58Z",
     "category_hint": "Dev Tools",
-    "category": "Dev Tools",
-    "desc_en": "AI-powered, free office suite with CLI for Docs, Sheets, Slides, and more.",
-    "desc_zh": " 免费的 AI 工控办公套件"
+    "category": "AI Tools",
+    "desc_en": "A free AI-based Office suite with built-in AI for Docs, Sheets, Slides, PDF, and Markdowns.",
+    "desc_zh": "自動化型科技"
   },
   {
     "name": "codex-security",
     "full_name": "openai/codex-security",
     "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
     "url": "https://github.com/openai/codex-security",
-    "stars": 14840,
+    "stars": 14856,
     "language": "TypeScript",
     "topics": [
       "ai-security",
@@ -270,15 +258,15 @@
     "created_at": "2026-07-13T22:00:13Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "A CLI and TypeScript SDK for security in code via OpenAI's Codex.",
-    "desc_zh": "AI代码安全工具"
+    "desc_en": "Provides security tools for AI-generated code.",
+    "desc_zh": "用作编码安防工具"
   },
   {
     "name": "FreeHand",
     "full_name": "microsoft/FreeHand",
     "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
     "url": "https://github.com/microsoft/FreeHand",
-    "stars": 14089,
+    "stars": 14235,
     "language": "Python",
     "topics": [
       "agent-harness",
@@ -292,15 +280,15 @@
     "created_at": "2026-11-17T09:07:41Z",
     "category_hint": "Dev Tools",
     "category": "Dev Tools",
-    "desc_en": "A versatile CLI tool for managing AI agent workflows.",
-    "desc_zh": "终端工具用于管理AI工作流"
+    "desc_en": "A lightweight tool maintaining agent workflows with Python scripts.",
+    "desc_zh": "開发工具"
   },
   {
     "name": "RemoveMacAI",
     "full_name": "omlahore/RemoveMacAI",
     "description": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
     "url": "https://github.com/omlahore/RemoveMacAI",
-    "stars": 6882,
+    "stars": 6915,
     "language": "Swift",
     "topics": [
       "ai-blocker",
@@ -318,15 +306,15 @@
     "created_at": "2026-09-29T11:02:39Z",
     "category_hint": "Data & Analytics",
     "category": "Dev Tools",
-    "desc_en": "A tool to disable Apple Intelligence and remove models on Mac.",
-    "desc_zh": "智能界面禁用工具"
+    "desc_en": "A native app and CLI to block Apple Intelligence and cleaning macOS.",
+    "desc_zh": "猫咪智能遮罩"
   },
   {
     "name": "hatamoto",
     "full_name": "Zen-Labs-Corp/hatamoto",
     "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
     "url": "https://github.com/Zen-Labs-Corp/hatamoto",
-    "stars": 2256,
+    "stars": 2338,
     "language": "Go",
     "topics": [
       "aeo",
@@ -353,8 +341,8 @@
     "created_at": "2026-10-27T03:50:28Z",
     "category_hint": "Data & Analytics",
     "category": "Data & Analytics",
-    "desc_en": "Hatamoto: secure CMS with AI analytics, self-hosted.",
-    "desc_zh": "藍帽航拍分析"
+    "desc_en": "Hatamoto is a self-hosted CMS with AI analytics and plugin support.",
+    "desc_zh": "哈伯投网: 材料分析社交网络"
   },
   {
     "name": "talivia",
@@ -381,15 +369,15 @@
     "created_at": "2026-07-29T07:56:49Z",
     "category_hint": "Data & Analytics",
     "category": "Data & Analytics",
-    "desc_en": "Open-source, self-hosted analytics platform for founders tracking web analytics, session replay, and revenue attribution.",
-    "desc_zh": "开源，用于分析网站的离线分析软件"
+    "desc_en": "Open-source analytics platform for founders with web analytics, session replay, and revenue attribution.",
+    "desc_zh": "开放源自助战略分析平台"
   },
   {
     "name": "dashboard-design-skill",
     "full_name": "abdiraimov-otabek/dashboard-design-skill",
     "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards.",
     "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
-    "stars": 1639,
+    "stars": 1649,
     "language": "Shell",
     "topics": [
       "agent-skills",
@@ -405,15 +393,15 @@
     "created_at": "2026-10-20T06:20:46Z",
     "category_hint": "Data & Analytics",
     "category": "Design & Creative",
-    "desc_en": "A shell skill for designing and assessing clean user interfaces for dashboards.",
-    "desc_zh": "设计清晰美观的界面"
+    "desc_en": "A skill for creating clean and honest dashboards with UI components like KPI tiles and charts.",
+    "desc_zh": "创可 والتن代表"
   },
   {
     "name": "antigravity-usage-monitor",
     "full_name": "yuhuan-dev/antigravity-usage-monitor",
     "description": "Real-time Google Antigravity monitor for token usage, context windows, quotas, generation speed (TPS), TTFT and subagent analytics.",
     "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
-    "stars": 1341,
+    "stars": 1355,
     "language": "JavaScript",
     "topics": [
       "antigravity",
@@ -437,15 +425,15 @@
     "created_at": "2026-10-13T19:38:58Z",
     "category_hint": "Data & Analytics",
     "category": "Data & Analytics",
-    "desc_en": "Monitor real-time data for Google Antigravity token usage and analytics.",
-    "desc_zh": "实时监控ググアン特定用数据"
+    "desc_en": "Real-time Google Antigravity token usage statistics and analytics dashboard.",
+    "desc_zh": "实时监控 Google Antigravity 数据统计"
   },
   {
     "name": "Anthropic-Cybersecurity-Skills",
     "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
     "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
     "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-    "stars": 37961,
+    "stars": 38016,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -472,15 +460,15 @@
     "created_at": "2026-02-25T09:47:50Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "817 structured cybersecurity skills mapped to major frameworks for AI-based security agents.",
-    "desc_zh": "信息安全相关的1577个结构化技能"
+    "desc_en": "A repository for structured cybersecurity skills vital for AI agent development.",
+    "desc_zh": "网络安全技能集"
   },
   {
     "name": "AiSOC",
     "full_name": "beenuar/AiSOC",
     "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
     "url": "https://github.com/beenuar/AiSOC",
-    "stars": 9305,
+    "stars": 9432,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -507,15 +495,15 @@
     "created_at": "2026-05-02T03:30:19Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "Open-source SOC platform for AI-driven threat analysis and incident handling",
-    "desc_zh": "AI-Cybersecurity alert fusion 平台"
+    "desc_en": "An AI-powered SOC platform with alert fusion and MITRE ATT&CK integration for cybersecurity enhancement.",
+    "desc_zh": "安全 плане智慧 SOC"
   },
   {
     "name": "artex-global",
     "full_name": "jiwoochris/artex-global",
     "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
     "url": "https://github.com/jiwoochris/artex-global",
-    "stars": 6760,
+    "stars": 6784,
     "language": "Go",
     "topics": [
       "ai-agent",
@@ -536,45 +524,15 @@
     "created_at": "2026-10-03T14:49:48Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "ARTEX is a multi-agent penetration-testing framework for security professionals.",
-    "desc_zh": "AI 自动漏洞扫描框架"
-  },
-  {
-    "name": "SilentSniffer",
-    "full_name": "AhmadHassan-BTed/SilentSniffer",
-    "description": "A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular architecture for browser-based intelligence gathering, hardware fingerprinting, and security research.",
-    "url": "https://github.com/AhmadHassan-BTed/SilentSniffer",
-    "stars": 5799,
-    "language": "JavaScript",
-    "topics": [
-      "browser-security",
-      "cybersecurity",
-      "de-anonymization",
-      "ethical-hacking",
-      "ethical-hacking-tool",
-      "fingerprinting",
-      "forensics",
-      "intelligence-gathering",
-      "javascript",
-      "osint",
-      "penetration-testing",
-      "red-team",
-      "security-research",
-      "toolkit",
-      "vulnerability-assessment"
-    ],
-    "created_at": "2026-04-26T12:54:53Z",
-    "category_hint": "Security",
-    "category": "Security",
-    "desc_en": "A de-anonymization tool for security analysis and profiling",
-    "desc_zh": "安全分析工具"
+    "desc_en": "An autonomous penetration-testing framework for security defense, available in multiple languages.",
+    "desc_zh": "防溯網アーキテクテク,,"
   },
   {
     "name": "Clouds-Against-Humanity",
     "full_name": "ChiefGyk3D/Clouds-Against-Humanity",
     "description": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.",
     "url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
-    "stars": 5791,
+    "stars": 5870,
     "language": "Python",
     "topics": [
       "aws",
@@ -597,8 +555,38 @@
     "created_at": "2026-10-10T17:50:27Z",
     "category_hint": "Security",
     "category": "Security",
-    "desc_en": "Learn cloud security by building a homelab from scratch.",
-    "desc_zh": "學雲安全建設"
+    "desc_en": "Learn cloud security fundamentals through hands-on learning in a homelab environment.",
+    "desc_zh": "学习云安全基础"
+  },
+  {
+    "name": "SilentSniffer",
+    "full_name": "AhmadHassan-BTed/SilentSniffer",
+    "description": "A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular architecture for browser-based intelligence gathering, hardware fingerprinting, and security research.",
+    "url": "https://github.com/AhmadHassan-BTed/SilentSniffer",
+    "stars": 5800,
+    "language": "JavaScript",
+    "topics": [
+      "browser-security",
+      "cybersecurity",
+      "de-anonymization",
+      "ethical-hacking",
+      "ethical-hacking-tool",
+      "fingerprinting",
+      "forensics",
+      "intelligence-gathering",
+      "javascript",
+      "osint",
+      "penetration-testing",
+      "red-team",
+      "security-research",
+      "toolkit",
+      "vulnerability-assessment"
+    ],
+    "created_at": "2026-04-26T12:54:53Z",
+    "category_hint": "Security",
+    "category": "Security",
+    "desc_en": "A framework for ethical de-anonymization and vulnerability diagnostics.",
+    "desc_zh": "安全漏洞诊断工具"
   },
   {
     "name": "lint",
@@ -620,29 +608,29 @@
     "created_at": "2026-09-02T11:51:38Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "A TypeScript linter for enforcing Tailwind CSS design systems.",
-    "desc_zh": "设计规范lint器"
+    "desc_en": "Lint design system rules for agent verification in Tailwind CSS.",
+    "desc_zh": "设计系统lint工具"
   },
   {
     "name": "CS-Fundamentals",
     "full_name": "Krishnagangwal/CS-Fundamentals",
     "description": "Curated CS fundamentals for placement prep: DSA,Computer Networks, DBMS & SQL, OOPs, Operating Systems, System Design & Software Engineering",
     "url": "https://github.com/Krishnagangwal/CS-Fundamentals",
-    "stars": 3574,
+    "stars": 3577,
     "language": "",
     "topics": [],
     "created_at": "2026-06-28T07:08:15Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "Curated CS fundamentals for placement preparation.",
-    "desc_zh": "编写入门课程"
+    "desc_en": "A comprehensive course in computer science fundamentals for placement preparation.",
+    "desc_zh": "創意工夫 Course"
   },
   {
     "name": "video-talkcraft",
     "full_name": "Vincentwei1021/video-talkcraft",
     "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
     "url": "https://github.com/Vincentwei1021/video-talkcraft",
-    "stars": 2931,
+    "stars": 2939,
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -661,15 +649,15 @@
     "created_at": "2026-08-22T17:11:05Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "Video-talkCraft leverages AI for creating explainer videos with synchronized voiceovers and motion graphics.",
-    "desc_zh": "视频讲艺搭配AI制作解释性视频"
+    "desc_en": "A tool that integrates AI with motion-graphics and video-production.",
+    "desc_zh": "平滑结合了 AI, 视觉效果, 视频创作"
   },
   {
     "name": "breakscale",
     "full_name": "workersio/breakscale",
     "description": "Build a system, load it until it breaks, and watch why. A system design simulator for learning distributed systems.",
     "url": "https://github.com/workersio/breakscale",
-    "stars": 2651,
+    "stars": 2658,
     "language": "TypeScript",
     "topics": [
       "canvas",
@@ -686,15 +674,15 @@
     "created_at": "2026-08-23T06:21:21Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "Build and simulate distributed systems to learn system design.",
-    "desc_zh": "构建模拟分布式系统"
+    "desc_en": "Learn distributed systems by simulating system load until failure.",
+    "desc_zh": "设计模拟器学习分布式系统"
   },
   {
     "name": "open-artifacts",
     "full_name": "openartifactsai/open-artifacts",
     "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
     "url": "https://github.com/openartifactsai/open-artifacts",
-    "stars": 1960,
+    "stars": 2048,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -717,8 +705,8 @@
     "created_at": "2026-11-17T02:25:25Z",
     "category_hint": "Design & Creative",
     "category": "Design & Creative",
-    "desc_en": "Locally saves and manages various design tools and artifacts seamlessly.",
-    "desc_zh": "设计工具和艺术品图库"
+    "desc_en": "Open-source repository for sharing various design artifacts and tools.",
+    "desc_zh": "美术资源及工具"
   },
   {
     "name": "sphere-sdk",
@@ -736,8 +724,8 @@
     "created_at": "2026-01-27T12:05:07Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "A TypeScript SDK for creating autonomous economic agents in a blockchain environment.",
-    "desc_zh": "区块链用於自動經濟代理"
+    "desc_en": "Sphere SDK enables autonomous, economic agent interaction with blockchain-based P2P transactions; nhà thầu, bản quyền, đạt độ bí mật tuyệt đối, rất nhanh",
+    "desc_zh": "区块链SDK，交易 veloz"
   },
   {
     "name": "crypto-bar-mac",
@@ -771,15 +759,15 @@
     "created_at": "2026-06-22T20:30:03Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "macOS app showing real-time cryptocurrency prices in the menu bar using CoinGecko's API",
-    "desc_zh": "加密币桌面解锁"
+    "desc_en": "macOS app showing live cryptocurrency prices with CoinGecko API",
+    "desc_zh": "加密货币实时显示"
   },
   {
     "name": "ebti",
     "full_name": "Wangdev0/ebti",
     "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
     "url": "https://github.com/Wangdev0/ebti",
-    "stars": 1144,
+    "stars": 1143,
     "language": "TypeScript",
     "topics": [
       "blockchain",
@@ -796,15 +784,15 @@
     "created_at": "2026-11-30T16:12:36Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "Open-source Solana engine synchronizes Robinhood Chain trades with event records.",
-    "desc_zh": "链上交易日志推导平台"
+    "desc_en": "Open-source Solana market event engine, combining Solana, Robinhood Chain, and importable file records.",
+    "desc_zh": "Solana 开源市场引擎"
   },
   {
     "name": "AgentLens",
     "full_name": "ZhangJinHaHaHa/AgentLens",
     "description": "Agentlens is a trusted agent trading platform.  Here, you can quickly find the Agent that meets your needs, and you can also publish your own Agent to turn it into your digital asset.  We encourage everyone to transform their areas of expertise into Agents and turn them into digital assets, allowing others to see your unique strengths.",
     "url": "https://github.com/ZhangJinHaHaHa/AgentLens",
-    "stars": 1010,
+    "stars": 1011,
     "language": "TypeScript",
     "topics": [
       "agentic-ai",
@@ -831,8 +819,8 @@
     "created_at": "2026-04-15T16:21:03Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "An agent trading platform for blockchain-based digital assets.",
-    "desc_zh": "区块链资产交易平台"
+    "desc_en": "Platform for trading and publishing AI agents as digital assets.",
+    "desc_zh": "加密交易平台"
   },
   {
     "name": "swapper-toolkit",
@@ -866,8 +854,43 @@
     "created_at": "2026-03-23T10:53:26Z",
     "category_hint": "Web3 / Blockchain",
     "category": "Web3 / Blockchain",
-    "desc_en": "DeFi toolkit for AI agents to execute cryptotrading tasks.",
-    "desc_zh": "委托工具 pylint"
+    "desc_en": "DeFi toolkit for AI agents and coding assistants to manage crypto with trading and wallet features.",
+    "desc_zh": " 开放期式基金队列"
+  },
+  {
+    "name": "dsh-our-free-model",
+    "full_name": "Ebony-Vinyl/dsh-our-free-model",
+    "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "stars": 100641,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "ai-gateway",
+      "deepseek",
+      "deepseek-harness",
+      "desktop-app",
+      "dsh",
+      "dsh-plugin",
+      "extension-marketplace",
+      "llm",
+      "llm-gateway",
+      "local-ai",
+      "local-studio",
+      "macos",
+      "model-provider",
+      "model-router",
+      "openai-compatible",
+      "self-hosted",
+      "self-update",
+      "trae",
+      "windows-desktop"
+    ],
+    "created_at": "2026-09-24T16:17:19Z",
+    "category_hint": "AI Tools",
+    "category": "AI Tools",
+    "desc_en": "Kimi K3.1pro; DeepSeek V4.1 models available; AI local gateway; Agent client for free",
+    "desc_zh": "機器學習模型免費"
   },
   {
     "name": "MOSS-Image",
@@ -999,29 +1022,6 @@
     "category": "Design & Creative",
     "desc_en": "A TypeScript design system for AI application interfaces.",
     "desc_zh": "人工智能设计系统"
-  },
-  {
-    "name": "logo-design-skill",
-    "full_name": "kaankiziltug/logo-design-skill",
-    "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-    "url": "https://github.com/kaankiziltug/logo-design-skill",
-    "stars": 9613,
-    "language": "HTML",
-    "topics": [
-      "agent-skills",
-      "branding",
-      "claude",
-      "claude-skills",
-      "codex",
-      "gemini-cli",
-      "logo-design",
-      "svg"
-    ],
-    "created_at": "2026-09-26T08:23:34Z",
-    "category_hint": "AI Tools",
-    "category": "Design & Creative",
-    "desc_en": "A comprehensive guide to logo-design skills, including principles and SVG craft.",
-    "desc_zh": "设计技能指南"
   },
   {
     "name": "high-stakes-analytics-decision-lab",
